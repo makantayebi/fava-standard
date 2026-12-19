@@ -101,8 +101,9 @@ COMPOSE_TRIGGER = {
     ("AD03", "shift"): 0xF101,  # E shift -> اَ
     ("AB05", "base"): 0xF104,   # B base  -> وْ (v0.0.5)
     ("AB05", "shift"): 0xF104,  # shift omitted = same as base; same trigger, not a separate rule
-    ("AD06", "base"): 0xF105,   # Y base  -> یْ (v0.0.6)
-    ("AD06", "shift"): 0xF105,  # shift omitted = same as base; same trigger, not a separate rule
+    ("AC03", "base"): 0xF106,   # D base  -> یْ (moved here from Y/AD06 in v0.0.7)
+    ("AC03", "shift"): 0xF106,  # shift omitted = same as base; same trigger, not a separate rule
+    ("AC06", "shift"): 0xF107,  # H shift -> اْ (v0.0.7)
 }
 
 

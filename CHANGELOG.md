@@ -3,6 +3,19 @@
 All notable changes to the Fava layout. Each entry links to the full
 writeup in that version's `notes.md`.
 
+## v0.0.7 — 2026-11-24
+
+- Y/AD06 and D/AC03 swap back: Y now takes ی (vowel /i/), D now takes
+  **یْ** (consonant /j/) — the reverse of `v0.0.6`. Every actual target
+  had already independently swapped these; this corrects the base
+  script to match them, not the other way around.
+- New: **اْ** (الف + سکون), on shift+ه/H alongside آ. Represents ع's
+  role in Persian pronunciation — a bare glottal stop, not the Arabic
+  pharyngeal consonant Persian never had — surfaced by بعدا
+  (/bæʔd.../, "later"), which had no way to mark that pause. ع itself
+  has never had a key in any version of this layout. See
+  [`versions/v0.0.7/notes.md`](versions/v0.0.7/notes.md).
+
 ## v0.0.6 — 2026-11-21
 
 - Disambiguated ی's two unrelated sounds (vowel /i/ vs. word-initial

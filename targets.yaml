@@ -46,10 +46,13 @@ targets:
     status: implemented
     repo: fava-android-keyboard
     layout_version: "0.0.10"
-    forked_from_script_version: "0.0.6"
+    forked_from_script_version: "0.0.7"
     app_version: "0.3.3"
     note: >
-      Forked at base 0.0.6 (layouts/android/v0.0.10/layout.yaml). v0.0.8
+      Forked at base 0.0.7 (layouts/android/v0.0.10/layout.yaml) — moved
+      from 0.0.6 after the fact, no key changes, once 0.0.7 corrected the
+      base script's Y/D split to match what this fork already had (see
+      versions/v0.0.7/notes.md). v0.0.8
       removes the entire top row (digits/symbols already reachable via
       the ۱۲۳ page or relocated to shift levels), extends row AD to 11
       keys (U becomes ع, a newly-shown key holds ج), and does a large
@@ -57,9 +60,11 @@ targets:
       ﷼ $), Persian-specific punctuation (٪ ؍ « »), and math symbols
       (+ = -), each placed through a deliberate, cascading reassignment
       rather than left wherever they happened to land. Also adopts the
-      base script's ی/یْ split, but swaps which of Y/D gets which
-      reading relative to the base script — an intentional Android-only
-      divergence. v0.0.9 continues the ۱۲۳-page reassignment (٪ to the
+      base script's ی/یْ split — swapping which of Y/D gets which
+      reading, relative to base 0.0.6, which is what this fork was still
+      forked from at the time; base 0.0.7 later corrected itself to
+      match this fork instead, so as of that version there's no
+      divergence here at all. v0.0.9 continues the ۱۲۳-page reassignment (٪ to the
       newly-shown [/AD11 key; : and ؛ become ≈ and ≠; و before backspace
       becomes ✓; N and M become < and >) and replaces U's ع with اْ
       (الف + سکون, matching the existing وْ/یْ combining-mark pattern) —
