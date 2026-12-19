@@ -457,10 +457,12 @@ ANDROID_KEY_LABEL = {"‌": "◂┆▸", "‍": "ZWJ"}  # نیم‌فاصله (t
 # TLDE + AE01-12 (v0.0.8): the whole top row removed — the digits were
 # already reachable via the ۱۲۳ page (v0.0.7), × already had a home there
 # too (shift+G/AC05), and ÷ moves to shift+X/AB02 instead (see layout.yaml).
-# AD11 (v0.0.8): un-hidden again — row AD is now the visual top row (the
-# old AE row is gone), and it gained ج (displaced when U/AD07 became ع).
+# AD11 (v0.0.8): un-hidden — row AD is now the visual top row (the old
+# AE row is gone), and it gained ج (displaced when U/AD07 became ع).
+# Hidden again in v0.0.11: ج moved back to U/AD07 to match the base
+# script, so nothing needs this slot anymore.
 ANDROID_HIDE_KEYS = {
-    "AD12", "BKSL",
+    "AD11", "AD12", "BKSL",
     "TLDE", "AE01", "AE02", "AE03", "AE04", "AE05", "AE06",
     "AE07", "AE08", "AE09", "AE10", "AE11", "AE12",
 }

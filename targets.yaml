@@ -45,9 +45,9 @@ targets:
   android:
     status: implemented
     repo: fava-android-keyboard
-    layout_version: "0.0.10"
+    layout_version: "0.0.11"
     forked_from_script_version: "0.0.7"
-    app_version: "0.3.3"
+    app_version: "0.3.5"
     note: >
       Forked at base 0.0.7 (layouts/android/v0.0.10/layout.yaml) — moved
       from 0.0.6 after the fact, no key changes, once 0.0.7 corrected the
@@ -77,7 +77,17 @@ targets:
       hidden since v0.0.7) is shown again, restored to base ".",
       shift "؟" right next to backspace; AB08's freed shift level
       (و, previously ؟) becomes "!", moved in from AB06 (د), whose
-      shift level is now unset. All Android-specific — none of this
+      shift level is now unset. v0.0.11 realigns U/AD07 and [/AD11 with
+      the base script, which this fork had drifted from: ج goes back to
+      U/AD07 (between ی/Y and ه/I, same physical arrangement as the base
+      script's AD row), and اْ moves off the main letter row entirely
+      onto shift+ه/H — exactly where base 0.0.7 put it. [/AD11 is hidden
+      again, since nothing needs that extra slot once ج isn't displaced
+      from U anymore; its ۱۲۳-page ٪ moves to ./AB09's symbols level
+      instead (previously just the unspecified "." default there).
+      app_version 0.3.4 (not described above) was a pure app-level fix —
+      the emoji picker's last-row-per-category stretching bug, fixed
+      identically in fava-demo-web. All Android-specific — none of this
       applies to a physical keyboard. app_version is this target's own
       release version (app/build.gradle.kts), independent of
       layout_version — it moves on Android-only changes (the
