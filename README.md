@@ -7,6 +7,9 @@ platform, this is the repo that settles it — not `windows-keyboard`, not
 `ubuntu-keyboard`, not whatever's currently installed on someone's
 machine. Those are downstream of this one.
 
+See [`ALPHABET.md`](ALPHABET.md) for the official letter count and the
+letter-vs-mark policy behind it.
+
 ## How this works
 
 Two independent things get versioned here, not one:
