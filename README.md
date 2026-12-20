@@ -7,8 +7,11 @@ platform, this is the repo that settles it — not `windows-keyboard`, not
 `ubuntu-keyboard`, not whatever's currently installed on someone's
 machine. Those are downstream of this one.
 
-See [`ALPHABET.md`](ALPHABET.md) for the official letter count and the
-letter-vs-mark policy behind it.
+Each base script version tracks its own official letter count and
+letter-vs-mark policy in its own `versions/<version>/ALPHABET.md` — the
+letter inventory is data, not something that stands outside versioning.
+See [`versions/v0.0.7/ALPHABET.md`](versions/v0.0.7/ALPHABET.md) for
+the current one.
 
 ## How this works
 

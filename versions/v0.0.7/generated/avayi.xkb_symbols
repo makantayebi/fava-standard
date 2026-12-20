@@ -11,7 +11,7 @@ xkb_symbols "avayi" {
     key <AE02> { [ Farsi_2, at ] };
     key <AE03> { [ Farsi_3, numbersign ] };
     key <AE04> { [ Farsi_4, UFDFC ] };
-    key <AE05> { [ Farsi_5, percent ] };
+    key <AE05> { [ Farsi_5, U066A ] };
     key <AE06> { [ Farsi_6, asciicircum ] };
     key <AE07> { [ Farsi_7, degree ] };
     key <AE08> { [ Farsi_8, asterisk ] };

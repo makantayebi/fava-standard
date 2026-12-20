@@ -20,6 +20,11 @@ summary: >
   same letter+سکون construction as یْ/وْ: the base letter (here ا)
   read in its non-default value. See notes.md.
 
+  Edited in place after this version was already committed/shipped
+  (an explicit exception, not an accident): shift+5/AE05 changes from
+  the Latin % to the Persian ٪ — a punctuation substitution, not a
+  letter, so ALPHABET.md's count is unaffected.
+
 keys:
   TLDE: { base: "U+00F7", shift: "U+00D7" }   # ÷ / × — unchanged
 
@@ -27,7 +32,7 @@ keys:
   AE02: { base: "U+06F2", shift: "U+0040" }   # unchanged
   AE03: { base: "U+06F3", shift: "U+0023" }   # unchanged
   AE04: { base: "U+06F4", shift: "U+FDFC" }   # unchanged
-  AE05: { base: "U+06F5", shift: "U+0025" }   # unchanged
+  AE05: { base: "U+06F5", shift: "U+066A" }   # ۵ / ٪ — Persian percent sign, replacing the Latin % (edited in place in this already-committed version, per explicit instruction)
   AE06: { base: "U+06F6", shift: "U+005E" }   # unchanged
   AE07: { base: "U+06F7", shift: "U+00B0" }   # unchanged
   AE08: { base: "U+06F8", shift: "U+002A" }   # unchanged

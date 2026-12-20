@@ -30,17 +30,20 @@ targets:
   ubuntu-us-ansi:
     status: implemented
     repo: ubuntu-keyboard
-    layout_version: "0.0.6"
-    forked_from_script_version: "0.0.6"
+    layout_version: "0.0.7"
+    forked_from_script_version: "0.0.7"
     note: >
-      Tracked under layouts/ubuntu-us-ansi/v0.0.6/ — identical to base
-      0.0.6 today, no actual divergence yet, but given its own version
-      number like every other target (see layouts/README.md) rather
-      than being a special case that just reads versions/ directly.
-      XKB's own keyboard geometry already abstracts ANSI-vs-ISO physical
-      key placement for the same symbols file — this is the only Linux
-      target that likely needs to exist at all. See TODO.md's
-      ubuntu-eu-iso entry.
+      Tracked under layouts/ubuntu-us-ansi/v0.0.7/ — identical to base
+      0.0.7 today (confirmed byte-identical generated output), no
+      actual divergence yet, but given its own version number like
+      every other target (see layouts/README.md) rather than being a
+      special case that just reads versions/ directly. XKB's own
+      keycodes are shape-agnostic across ANSI/ISO (confirmed against
+      /usr/share/X11/xkb/keycodes/evdev — <LSGT>, the one genuinely
+      ISO-exclusive key, is a standard keycode name regardless of
+      physical board, and this layout already assigns it a symbol) —
+      this is the only Linux target that likely needs to exist at all.
+      See TODO.md's ubuntu-eu-iso entry.
 
   android:
     status: implemented

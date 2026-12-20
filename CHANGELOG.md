@@ -15,6 +15,8 @@ writeup in that version's `notes.md`.
   (/bæʔd.../, "later"), which had no way to mark that pause. ع itself
   has never had a key in any version of this layout. See
   [`versions/v0.0.7/notes.md`](versions/v0.0.7/notes.md).
+- *(edited in place after shipping)* shift+5/AE05: Latin `%` → Persian
+  **٪**.
 
 ## v0.0.6 — 2026-11-21
 
